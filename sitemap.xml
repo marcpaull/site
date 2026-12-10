@@ -2,19 +2,10 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://marcpaull.com/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://marcpaull.com/#work</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://marcpaull.com/#portfolio</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://marcpaull.com/#services</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://marcpaull.com/#pricing</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://marcpaull.com/#about</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://marcpaull.com/#contact</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://marcpaull.com/privacy</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://marcpaull.com/terms</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://marcpaull.com/portfolio/agency-funnel</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://marcpaull.com/portfolio/coach-landing</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://marcpaull.com/portfolio/consultant-website</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://marcpaull.com/portfolio/ecommerce-funnel</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://marcpaull.com/portfolio/fitness-funnel</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://marcpaull.com/portfolio/local-service</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://marcpaull.com/portfolio/real-estate</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://marcpaull.com/portfolio/saas-landing</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>
